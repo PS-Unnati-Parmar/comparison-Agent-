@@ -9,7 +9,6 @@ Powered by **Ollama** (Llama 3) and **Streamlit**.
 *   **Agentic Workflow**: You don't run scripts; you give the Agent files, and it decides how to process them.
 *   **Automatic Diffing**: Identifies Added (A), Deleted (D), and Modified (M) records.
 *   **Detailed Insights**: For modified records, shows exactly which fields changed (`Old Value -> New Value`).
-*   **No Hardcoding**: The Agent dynamically selects tools based on the conversation context.
 
 ## 🛠️ Prerequisites
 
