@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Excel Data & Reports
+# Ignore all excel files by default to protect data
+*.xlsx
+
+# Temporary Files
+temp_v38.xlsx
+temp_v39.xlsx
+temp_uploads/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
